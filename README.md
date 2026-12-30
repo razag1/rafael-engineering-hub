@@ -193,7 +193,7 @@ The repository includes:
 **Rafael Zaparolli**
 
 - GitHub: [@razag1](https://github.com/razag1)
-- LinkedIn: [Rafael Zaparolli de Agustini](https://www.linkedin.com/in/rafael-zaparolli-de-agustini-09a8871a9/)
+- LinkedIn: [Rafael Zaparolli de Agustini](https://www.linkedin.com/in/rafaelzaparolli)
 
 <details>
 <summary>Resumo em português</summary>
